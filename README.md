@@ -13,4 +13,4 @@
 - **해양 대기질 월 조회 약 7분 40초 → 3.4초**: 실행계획으로 전체 스캔 원인을 찾아 조회 조건과 인덱스 조정
 
 ## 기술
-Java · Spring Boot · Spring Data JPA · QueryDSL · MariaDB · PostgreSQL · OpenTelemetry · Testcontainers
+Java · Spring Boot · Spring Data JPA · QueryDSL · MariaDB · PostgreSQL · OpenTelemetry
