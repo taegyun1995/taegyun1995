@@ -1,6 +1,6 @@
 # 이태균
 
-결제와 주문이 어긋나거나, 수집 데이터가 버려지거나, 조회가 몇 분씩 걸리는 문제를 막고 고쳐 온 Java·Spring 백엔드 개발자입니다. (경력 3년+)
+결제와 주문이 어긋나거나, 수집 데이터가 버려지거나, 조회가 몇 분씩 걸리는 문제를 막고 고쳐 온 백엔드 개발자입니다. (경력 3년+)
 
 [이력서](https://taegyun1995.github.io/resume/) · [포트폴리오](https://taegyun1995.github.io/portfolio/) · [기술 블로그](https://gyunny.tistory.com/)
 
